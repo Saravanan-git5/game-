@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Games World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎮 GAMES WORLD</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#games">Games</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>WELCOME TO GAMES WORLD</h2>
+    <p>Play More. Enjoy More. Game For Free!</p>
+    <a href="#games" class="btn">Explore Games</a>
+</section>
+
+<section id="games">
+    <h2>🔥 POPULAR GAMES</h2>
+
+    <input type="text" id="search"
+        placeholder="Search your favourite game..."
+        onkeyup="searchGames()">
+
+    <div class="games-container">
+
+        <div class="game-card">
+            <div class="game-icon">🔥</div>
+            <h3>Free Fire</h3>
+            <p>Battle Royale Game</p>
+            <button onclick="playGame('Free Fire')">View Game</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">⚔️</div>
+            <h3>Clash of Clans</h3>
+            <p>Strategy Game</p>
+            <button onclick="playGame('Clash of Clans')">View Game</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🎯</div>
+            <h3>BGMI / PUBG</h3>
+            <p>Battle Royale Game</p>
+            <button onclick="playGame('BGMI / PUBG')">View Game</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🔫</div>
+            <h3>Call of Duty</h3>
+            <p>Action Game</p>
+            <button onclick="playGame('Call of Duty')">View Game</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🧱</div>
+            <h3>Minecraft</h3>
+            <p>Adventure Game</p>
+            <button onclick="playGame('Minecraft')">View Game</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🏃</div>
+            <h3>Subway Surfers</h3>
+            <p>Running Game</p>
+            <button onclick="playGame('Subway Surfers')">View Game</button>
+        </div>
+
+        <div class="game-card">
+            <div class="game-icon">🎮</div>
+            <h3>Roblox</h3>
+            <p>Adventure Game</p>
+            <button onclick="playGame('Roblox')">View Game</button>
+        </div>
+
+    </div>
+</section>
+
+<section id="about">
+    <h2>ABOUT US</h2>
+    <p>Welcome to Games World. Discover exciting games
+       and explore your favourite gaming worlds!</p>
+</section>
+
+<footer>
+    <p>© 2026 Games World | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #100c25;
+    color: white;
+}
+
+/* Header */
+header {
+    background: linear-gradient(90deg, #7200ca, #e900ff);
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: yellow;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(120deg, #191970, #7200ca, #e900ff);
+}
+
+.hero h2 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #00e5ff;
+    color: #111;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* Games */
+#games {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+#games h2 {
+    color: #00e5ff;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+#search {
+    width: 80%;
+    max-width: 450px;
+    padding: 15px;
+    border: 2px solid #e900ff;
+    border-radius: 25px;
+    margin-bottom: 35px;
+    font-size: 16px;
+}
+
+.games-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.game-card {
+    background: linear-gradient(145deg, #29204b, #481078);
+    width: 250px;
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #a34cff;
+    box-shadow: 0 5px 20px #7300bb55;
+    transition: 0.3s;
+}
+
+.game-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 8px 25px #e900ff88;
+}
+
+.game-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.game-card h3 {
+    color: #00e5ff;
+    margin-bottom: 12px;
+}
+
+.game-card p {
+    margin-bottom: 20px;
+    color: #ddd;
+}
+
+button {
+    background: linear-gradient(90deg, #00e5ff, #e900ff);
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+/* About */
+#about {
+    background: #24133f;
+    text-align: center;
+    padding: 55px 20px;
+}
+
+#about h2 {
+    color: #ffcc00;
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    background: #05030d;
+    text-align: center;
+    padding: 25px;
+    color: #00e5ff;
+}
